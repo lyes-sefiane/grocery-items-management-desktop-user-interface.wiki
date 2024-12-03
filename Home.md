@@ -9,12 +9,12 @@
 <h2>Table Of Contents</h2>
 
 * [Grocery Items Management Desktop User Interface][user-interface]
-* [Grocery Items Management User Interface Architecture][user-interface-architecture]
+* [Grocery Items Management Desktop User Interface Architecture][user-interface-architecture]
 
 
 
 [user-interface]: https://github.com/lyes-sefiane/grocery-items-management-desktop-user-interface/wiki/Grocery-Items-Management-Desktop-User-Interface
-[user-interface-architecture]: https://github.com/lyes-sefiane/grocery-items-management-application/wiki/Grocery-Items-Management-User-Interface-Design
+[user-interface-architecture]: https://github.com/lyes-sefiane/grocery-items-management-desktop-user-interface/wiki/Grocery-Items-Management-User-Interface-Architecture
 
 
 
