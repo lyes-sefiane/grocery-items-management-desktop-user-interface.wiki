@@ -1,4 +1,4 @@
-<h1 align="center">Welcome to the Grocery Items Management Desktop User Interface</h1>
+<h1 align="center">Welcome to the Grocery Items Management <br /> Desktop User Interface</h1>
 <h3 align="center">A JavaFX Desktop User Interface</h3>
 
 <p align="center">
