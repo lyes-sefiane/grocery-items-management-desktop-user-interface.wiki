@@ -1,7 +1,7 @@
 # Welcome 
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/welcome.PNG" width="100%">
+<img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-desktop-user-interface/images/welcome.PNG" width="100%">
 </p> 
 
 # Grocery Items
