@@ -2,7 +2,7 @@
 <h3 align="center">A JavaFX Desktop User Interface</h3>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/main-logo.png" width="25%">
+<img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-desktop-user-interface/images/main-logo.png" width="25%">
 </p>
 
 
